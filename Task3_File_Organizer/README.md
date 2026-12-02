@@ -17,3 +17,13 @@ sorting files into category subfolders based on their extension.
 - `make_test_files.py` - creates dummy files for testing
 
 ## How to run
+python organizer.py "folder_path"
+python organizer.py "folder_path" --dry-run
+
+## How to test
+1. Run `python make_test_files.py` (creates a `practice2` folder)
+2. Run `python organizer.py practice2`
+3. Check `practice2` for the sorted subfolders
+
+## Tools used
+Python 3, os, shutil, pathlib, logging
